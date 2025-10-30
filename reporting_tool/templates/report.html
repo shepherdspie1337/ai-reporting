@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}Report for {{ client_name }}{% endblock %}
+
+{% block content %}
+    <h1>Report for {{ client_name }}</h1>
+    <div>
+        {{ report|safe }}
+    </div>
+    <a href="{{ url_for('dashboard') }}">Back to Dashboard</a>
+{% endblock %}
