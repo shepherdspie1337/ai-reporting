@@ -14,6 +14,8 @@ This is a Flask-based web application for generating monthly performance reports
     ```
     SECRET_KEY='your_flask_secret_key'
     GEMINI_API_KEY='your_gemini_api_key'
+    GOOGLE_ADS_DEVELOPER_TOKEN='your_google_ads_developer_token'
+    GOOGLE_ADS_LOGIN_CUSTOMER_ID='your_google_ads_login_customer_id'
     ```
 
 3.  **Create `credentials.json`:**

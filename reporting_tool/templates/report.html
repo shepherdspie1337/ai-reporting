@@ -4,8 +4,16 @@
 
 {% block content %}
     <h1>Report for {{ client_name }}</h1>
+
+    <h2>Google Analytics 4 Performance</h2>
+    <img src="{{ ga4_chart }}" alt="GA4 Chart">
+
+    <h2>Google Ads Performance</h2>
+    <img src="{{ ads_chart }}" alt="Google Ads Chart">
+
     <div>
         {{ report|safe }}
     </div>
+
     <a href="{{ url_for('dashboard') }}">Back to Dashboard</a>
 {% endblock %}
